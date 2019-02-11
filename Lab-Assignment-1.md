@@ -1,6 +1,6 @@
-**Team ID - **
+**Team ID -**
 
-**Team Members **
+**Team Members**
 * Rella Sirisha - 30
 * Sai Sree Nikitha Pateel - 26
 * Mutha,Naga Venkata Satya Pranoop - 23
