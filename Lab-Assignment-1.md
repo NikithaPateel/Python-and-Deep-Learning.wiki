@@ -41,7 +41,7 @@ The main aim of the lab work is to create exposure to the Python basic concepts 
 
 ![](https://github.com/NikithaPateel/Python-and-Deep-Learning/blob/master/Lab_Assignments/Lab_1/code%20and%20output/tuple_output.JPG)
 
-### **3.List Operation to find the common and not common elements in the two lists**
+### **3.List Operation to find the elements which are common and not common in the two lists**
 
 **Approach:** Convert the given lists into sets. To get the common elements perform intersection operation on both the sets.
 To get the elements which are not common - Perform Union operation on both the sets and get the difference of Union and Intersection of the given sets.
