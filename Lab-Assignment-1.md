@@ -1,8 +1,9 @@
-**Team ID -**
+**Team ID - **
+
 **Team Members **
-Rella Sirisha - 30
-Sai Sree Nikitha Pateel - 26
-Mutha,Naga Venkata Satya Pranoop - 23
+* Rella Sirisha - 30
+* Sai Sree Nikitha Pateel - 26
+* Mutha,Naga Venkata Satya Pranoop - 23
 
 ### Introduction
 This report is about the Python basic topics including OOPS concepts.
