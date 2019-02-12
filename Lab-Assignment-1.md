@@ -75,7 +75,7 @@ The main aim of the lab work is to create exposure to the Python basic concepts 
 
 **Approach**
 
-Consider an input string.
+* Consider an input string.
 * Initialize two strings one to store current substring and other to store longest substring.
 * Initialize the set to check the repeating characters
 * loop through each character in the string and add it to the set and the current substring, if the character is not present in the set.
@@ -95,7 +95,8 @@ Consider an input string.
 ### **6. Downloading a webpage containing a table and saving the information to a file**
 
 **Approach:** 
-Download the webpage. Scrape the webpage using Beautifulsoup.
+
+* Download the webpage. Scrape the webpage using Beautifulsoup.
 * Find the table in the html doc obtained after scraping.
 * Open a text file ,loop though each row in the table and add the content in to a text file.
 
