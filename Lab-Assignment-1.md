@@ -54,7 +54,28 @@ To get the elements which are not common - Perform Union operation on both the s
 
 ![](https://github.com/NikithaPateel/Python-and-Deep-Learning/blob/master/Lab_Assignments/Lab_1/code%20and%20output/list_output.JPG)
 
-### **4. Downloading a webpage containing a table and saving the information to a file**
+### **4. Finding the longest sub string without repeating characters**
+
+**Approach**
+
+Consider an input string.
+* Initialize two string one to store current substring and other to store longest substring.
+* Initialize the set to check the repeating characters
+* loop through each character in the string and add it to the set and the current substring, if the character is not present in the set.
+* If character already exists in the set then empty the set and current substring
+* After adding characters to the current substring, check if the length of current substring is greater than the len of the longest subsstring. If if is greater then update the value of longest substring to the current substring.
+* Print the length of the longest substring and its value. 
+
+
+**Workflow**
+
+![](https://github.com/NikithaPateel/Python-and-Deep-Learning/blob/master/Lab_Assignments/Lab_1/code%20and%20output/longest_substring.JPG)
+
+**Output**
+
+![](https://github.com/NikithaPateel/Python-and-Deep-Learning/blob/master/Lab_Assignments/Lab_1/code%20and%20output/longest_sub_output.JPG)
+
+### **6. Downloading a webpage containing a table and saving the information to a file**
 
 **Approach:** Scrapping the webpage using Beautifulsoup. Looping through each row and storing the data of states and capitals in to a text file.
 
