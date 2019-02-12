@@ -15,11 +15,16 @@ The main aim of the lab work is to create exposure to the Python basic concepts 
 * To Find the common and different elements in two lists.
 * To Find the longest substring without repeating characters for a given string.
 * To Create Airline Booking Reservation System Using OOPS Concepts.
-* To program a code which download a web page containing a table using Request library, then parsing the page using Beautifusoup library and save all the information of the table in a file.
+* To program a code which download a web page containing a table using Request library, then parsing the page using Beautifulsoup library and save all the information of the table in a file.
 
 ### **1. Compute Net Amount of a bank transaction**
 
-**Approach** : To take the console input from the user and perform arithmetic operation based on the deposit or withdrawal.
+**Approach**: 
+* Get the input from user regarding the transactions.
+* check if the transaction is deposit or withdrawal.
+* If it is deposit then add it to the total amount.
+* If it is withdrawal then deduct it from the total amount.
+* Display the final total amount.
 
 **Workflow:**
 
@@ -31,7 +36,13 @@ The main aim of the lab work is to create exposure to the Python basic concepts 
 
 ### 2.**Creating dictionary with List of tuples**
 
-**Approach:** Consider each tuple in the list. Initialize a dictionary. For each item in the list if the key value is already present in the dictionary then append the value to that key else create a new key value pair.
+**Approach:** 
+* Consider list of tuples as input.
+* Initialize a dictionary.
+* loop though each item in the list.
+* Check if the key value is already present in the dictionary. If it exists then append the current value to that key.
+* If the key does not exist in the dictionary then add the new key value pair to the dictionary.
+* Loop through each key,value pair in the dictionary and print the result.
 
 **Workflow** 
 
@@ -43,8 +54,14 @@ The main aim of the lab work is to create exposure to the Python basic concepts 
 
 ### **3.List Operation to find the elements which are common and not common in the two lists**
 
-**Approach:** Convert the given lists into sets. To get the common elements perform intersection operation on both the sets.
-To get the elements which are not common - Perform Union operation on both the sets and get the difference of Union and Intersection of the given sets.
+**Approach:** 
+* Consider two lists as input. One for the Python class and other for the web.
+* Convert the given lists into sets and perform the intersection operation to get the common elements in both the lists.
+* To get the elements which are not common in both the lists: 
+* Perform an Union operation to get the elements in both the lists.
+    Get the difference of Union and intersection of both the sets.This displays the 
+    uncommon elements in both the lists. 
+
 
 **Workflow**
 
@@ -59,7 +76,7 @@ To get the elements which are not common - Perform Union operation on both the s
 **Approach**
 
 Consider an input string.
-* Initialize two string one to store current substring and other to store longest substring.
+* Initialize two strings one to store current substring and other to store longest substring.
 * Initialize the set to check the repeating characters
 * loop through each character in the string and add it to the set and the current substring, if the character is not present in the set.
 * If character already exists in the set then empty the set and current substring
@@ -77,7 +94,10 @@ Consider an input string.
 
 ### **6. Downloading a webpage containing a table and saving the information to a file**
 
-**Approach:** Scrapping the webpage using Beautifulsoup. Looping through each row and storing the data of states and capitals in to a text file.
+**Approach:** 
+Download the webpage. Scrape the webpage using Beautifulsoup.
+* Find the table in the html doc obtained after scraping.
+* Open a text file ,loop though each row in the table and add the content in to a text file.
 
 **Workflow**
 
