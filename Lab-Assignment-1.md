@@ -91,22 +91,22 @@ The main aim of the lab work is to create exposure to the Python basic concepts 
 
 ![](https://github.com/NikithaPateel/Python-and-Deep-Learning/blob/master/Lab_Assignments/Lab_1/code%20and%20output/longest_sub_output.JPG)
 
-### **Airline Booking Reservation System**
+### **5.Airline Booking Reservation System**
 
 **Approach**
 We have created Five Classes Flight, Person, Passenger,Employee and Ticket. We have used Multiple Inheritance to Create Passenger and Employee Classes. Person Class is inherited from Flight and Passenger class and Employee Classes are inherited from Person. We created instances for Flight , Passenger, Employee and Ticket.
 
 **Workflow**
 
-Flight Class: To display the Flight details
+**Flight Class:** To display the Flight details
 
 ![](https://github.com/NikithaPateel/Python-and-Deep-Learning/blob/master/Lab_Assignments/Lab_1/code%20and%20output/Flight_class.JPG)
 
-Person Class : Inherited from the Flight class.
+**Person Class : **Inherited from the Flight class.
 
 ![](https://github.com/NikithaPateel/Python-and-Deep-Learning/blob/master/Lab_Assignments/Lab_1/code%20and%20output/Person_class.JPG)
 
-Passenger Class : Inherited from Person(Inherited from Flight class - Multiple Inheritance).
+**Passenger Class **: Inherited from Person(Inherited from Flight class - Multiple Inheritance).
 In the Passenger class we displayed the details of the passenger using method get_travel_details_passenger.
 
 Using method get_travelling_details we displayed the passengers in a particular Flight.
@@ -115,12 +115,12 @@ We considered Flight_ID an key and Passenger names as values.
 
 ![](https://github.com/NikithaPateel/Python-and-Deep-Learning/blob/master/Lab_Assignments/Lab_1/code%20and%20output/passanger_class.JPG) 
 
-Employee Class: Inherited from Person Class
+**Employee Class: **Inherited from Person Class
 In the Employee class we are displaying the travel details of the Employee using get_tavel_details_employee method.
 
 ![](https://github.com/NikithaPateel/Python-and-Deep-Learning/blob/master/Lab_Assignments/Lab_1/code%20and%20output/emploee_class.JPG)
 
-Ticket Class: It is Inherited from passenger class. Here we are displaying the ticket details of the passenger using get_boarding_pass method. 
+**Ticket Class:** It is Inherited from passenger class. Here we are displaying the ticket details of the passenger using get_boarding_pass method. 
 
 ![](https://github.com/NikithaPateel/Python-and-Deep-Learning/blob/master/Lab_Assignments/Lab_1/code%20and%20output/ticket_class.JPG)
 
