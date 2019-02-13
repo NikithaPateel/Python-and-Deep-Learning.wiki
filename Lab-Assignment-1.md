@@ -20,6 +20,7 @@ The main aim of the lab work is to create exposure to the Python basic concepts 
 ### **1. Compute Net Amount of a bank transaction**
 
 **Approach**: 
+
 * Get the input from user regarding the transactions.
 * check if the transaction is deposit or withdrawal.
 * If it is deposit then add it to the total amount.
@@ -37,6 +38,7 @@ The main aim of the lab work is to create exposure to the Python basic concepts 
 ### 2.**Creating dictionary with List of tuples**
 
 **Approach:** 
+
 * Consider list of tuples as input.
 * Initialize a dictionary.
 * loop though each item in the list.
@@ -55,6 +57,7 @@ The main aim of the lab work is to create exposure to the Python basic concepts 
 ### **3.List Operation to find the elements which are common and not common in the two lists**
 
 **Approach:** 
+
 * Consider two lists as input. One for the Python class and other for the web.
 * Convert the given lists into sets and perform the intersection operation to get the common elements in both the lists.
 * To get the elements which are not common in both the lists: 
@@ -94,19 +97,20 @@ The main aim of the lab work is to create exposure to the Python basic concepts 
 ### **5.Airline Booking Reservation System**
 
 **Approach**
+
 We have created Five Classes Flight, Person, Passenger,Employee and Ticket. We have used Multiple Inheritance to Create Passenger and Employee Classes. Person Class is inherited from Flight and Passenger class and Employee Classes are inherited from Person. We created instances for Flight , Passenger, Employee and Ticket.
 
 **Workflow**
 
-**Flight Class:** To display the Flight details
+**Flight Class:**To display the Flight details
 
 ![](https://github.com/NikithaPateel/Python-and-Deep-Learning/blob/master/Lab_Assignments/Lab_1/code%20and%20output/Flight_class.JPG)
 
-**Person Class : **Inherited from the Flight class.
+**Person Class:**Inherited from the Flight class.
 
 ![](https://github.com/NikithaPateel/Python-and-Deep-Learning/blob/master/Lab_Assignments/Lab_1/code%20and%20output/Person_class.JPG)
 
-**Passenger Class **: Inherited from Person(Inherited from Flight class - Multiple Inheritance).
+**Passenger Class:** Inherited from Person(Inherited from Flight class - Multiple Inheritance).
 In the Passenger class we displayed the details of the passenger using method get_travel_details_passenger.
 
 Using method get_travelling_details we displayed the passengers in a particular Flight.
@@ -115,7 +119,7 @@ We considered Flight_ID an key and Passenger names as values.
 
 ![](https://github.com/NikithaPateel/Python-and-Deep-Learning/blob/master/Lab_Assignments/Lab_1/code%20and%20output/passanger_class.JPG) 
 
-**Employee Class: **Inherited from Person Class
+**Employee Class:** Inherited from Person Class
 In the Employee class we are displaying the travel details of the Employee using get_tavel_details_employee method.
 
 ![](https://github.com/NikithaPateel/Python-and-Deep-Learning/blob/master/Lab_Assignments/Lab_1/code%20and%20output/emploee_class.JPG)
