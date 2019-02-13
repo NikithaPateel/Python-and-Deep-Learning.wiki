@@ -92,6 +92,68 @@ The main aim of the lab work is to create exposure to the Python basic concepts 
 
 ![](https://github.com/NikithaPateel/Python-and-Deep-Learning/blob/master/Lab_Assignments/Lab_1/code%20and%20output/longest_sub_output.JPG)
 
+### **Airline Booking Reservation System**
+
+**Approach**
+
+**Workflow**
+
+Flight Class: To display the Flight details
+
+![](https://github.com/NikithaPateel/Python-and-Deep-Learning/blob/master/Lab_Assignments/Lab_1/code%20and%20output/Flight_class.JPG)
+
+Person Class : Inherited from the Flight class.
+
+![](https://github.com/NikithaPateel/Python-and-Deep-Learning/blob/master/Lab_Assignments/Lab_1/code%20and%20output/Person_class.JPG)
+
+Passenger Class : Inherited from Person(Inherited from Flight class - Multiple Inheritance).
+In the Passenger class we displayed the details of the passenger using method get_travel_details_passenger.
+
+Using method get_travelling_details we displayed the passengers in a particular Flight.
+To do this we have used the dictionary to store the details of the flight and passenger names.
+We considered Flight_ID an key and Passenger names as values.
+
+![](https://github.com/NikithaPateel/Python-and-Deep-Learning/blob/master/Lab_Assignments/Lab_1/code%20and%20output/passanger_class.JPG) 
+
+Employee Class: Inherited from Person Class
+In the Employee class we are displaying the travel details of the Employee using get_tavel_details_employee method.
+
+![](https://github.com/NikithaPateel/Python-and-Deep-Learning/blob/master/Lab_Assignments/Lab_1/code%20and%20output/emploee_class.JPG)
+
+Ticket Class: It is Inherited from passenger class. Here we are displaying the ticket details of the passenger using get_boarding_pass method. 
+
+![](https://github.com/NikithaPateel/Python-and-Deep-Learning/blob/master/Lab_Assignments/Lab_1/code%20and%20output/ticket_class.JPG)
+
+In the below code we have created instances for the Flight, Passenger,Ticket, Employee 
+and called the required methods to display the results which is explained in the output screenshots.
+
+![](https://github.com/NikithaPateel/Python-and-Deep-Learning/blob/master/Lab_Assignments/Lab_1/code%20and%20output/airlines_code.JPG)
+
+**Output**
+
+Displaying the Flight details using method get_flight_details method in Flight Class.
+
+![](https://github.com/NikithaPateel/Python-and-Deep-Learning/blob/master/Lab_Assignments/Lab_1/code%20and%20output/flight_details.JPG)
+
+Displaying the Passenger details using get_passenger_details method in Passenger Class
+Here we considered Passenger passport_number as a private data member
+
+![](https://github.com/NikithaPateel/Python-and-Deep-Learning/blob/master/Lab_Assignments/Lab_1/code%20and%20output/travel_details_passanger.JPG)
+
+Displaying list of passengers on a Flight using get_travelling_passangers method
+
+![](https://github.com/NikithaPateel/Python-and-Deep-Learning/blob/master/Lab_Assignments/Lab_1/code%20and%20output/passangers_on_flight.JPG)
+
+
+Displaying the Employee details using get_details_details method in Employee Class
+Here we considered Employee SNN as a private data member
+
+![](https://github.com/NikithaPateel/Python-and-Deep-Learning/blob/master/Lab_Assignments/Lab_1/code%20and%20output/emploee.JPG)
+
+Displaying the Boarding pass using get_boarding_pass_details in Ticket Class
+
+![](https://github.com/NikithaPateel/Python-and-Deep-Learning/blob/master/Lab_Assignments/Lab_1/code%20and%20output/ticket.JPG) 
+
 ### **6. Downloading a webpage containing a table and saving the information to a file**
 
 **Approach:** 
