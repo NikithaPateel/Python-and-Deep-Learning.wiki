@@ -171,7 +171,7 @@ Displaying the Boarding pass using get_boarding_pass_details in Ticket Class
 ![](https://github.com/NikithaPateel/Python-and-Deep-Learning/blob/master/Lab_Assignments/Lab_1/code%20and%20output/web_output.JPG)
 
 ### Conclusion:
-
+Performing these tasks gave us keen understanding about the manipulations of lists, tuples, strings, concepts of Object-Oriented Programming and Web Scrapping and how it is useful in real world applications. These tasks kick started our problem solving and logical thinking skills. 
 
 ### References: 
 
