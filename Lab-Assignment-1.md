@@ -62,7 +62,6 @@ The main aim of the lab work is to create exposure to the Python basic concepts 
     Get the difference of Union and intersection of both the sets.This displays the 
     uncommon elements in both the lists. 
 
-
 **Workflow**
 
 ![](https://github.com/NikithaPateel/Python-and-Deep-Learning/blob/master/Lab_Assignments/Lab_1/code%20and%20output/list_operations_code.JPG)
@@ -80,7 +79,7 @@ The main aim of the lab work is to create exposure to the Python basic concepts 
 * Initialize the set to check the repeating characters
 * loop through each character in the string and add it to the set and the current substring, if the character is not present in the set.
 * If character already exists in the set then empty the set and current substring
-* After adding characters to the current substring, check if the length of current substring is greater than the len of the longest subsstring. If if is greater then update the value of longest substring to the current substring.
+* After adding characters to the current substring, check if the length of current substring is greater than the len of the longest substring. If if is greater then update the value of longest substring to the current substring.
 * Print the length of the longest substring and its value. 
 
 
@@ -95,6 +94,7 @@ The main aim of the lab work is to create exposure to the Python basic concepts 
 ### **Airline Booking Reservation System**
 
 **Approach**
+We have created Five Classes Flight, Person, Passenger,Employee and Ticket. We have used Multiple Inheritance to Create Passenger and Employee Classes. Person Class is inherited from Flight and Passenger class and Employee Classes are inherited from Person. We created instances for Flight , Passenger, Employee and Ticket.
 
 **Workflow**
 
@@ -171,6 +171,7 @@ Displaying the Boarding pass using get_boarding_pass_details in Ticket Class
 ![](https://github.com/NikithaPateel/Python-and-Deep-Learning/blob/master/Lab_Assignments/Lab_1/code%20and%20output/web_output.JPG)
 
 ### Conclusion:
+
 
 ### References: 
 
