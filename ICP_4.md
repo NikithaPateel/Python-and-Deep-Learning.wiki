@@ -1,10 +1,10 @@
-Implementing Naïve Bayes method using scikit-learn library
+**Implementing Naïve Bayes method using scikit-learn library**
 
 ![](https://github.com/NikithaPateel/Python-and-Deep-Learning/blob/master/ICP_4/output/naive_bayes.JPG)
 
 ![](https://github.com/NikithaPateel/Python-and-Deep-Learning/blob/master/ICP_4/output/naive_bayes_output.JPG)
 
-Implementing linear SVM method using scikit-learn library
+**Implementing linear SVM method using scikit-learn library**
 
 ![](https://github.com/NikithaPateel/Python-and-Deep-Learning/blob/master/ICP_4/output/linear_svm.JPG)
 
@@ -14,7 +14,7 @@ When comparing the accuracy, SVM- linear algorithm is more accurate than Naive B
 SVM accuracy is 0.94 and Naive-Bayes accuracy is 0.92
 As the Naive Bayes treats models independently where as SVM looks at the interaction between them. So performance of SVM is better than Naive Bayes.
 
-Implementing RBF Kernal SVM method using scikit-learn library
+**Implementing RBF Kernal SVM method using scikit-learn library**
 
 ![](https://github.com/NikithaPateel/Python-and-Deep-Learning/blob/master/ICP_4/output/rbf_svm.JPG)
 
