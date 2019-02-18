@@ -11,7 +11,7 @@
 ![](https://github.com/NikithaPateel/Python-and-Deep-Learning/blob/master/ICP_4/output/linear_svm_output.JPG)
 
 When comparing the accuracy, SVM- linear algorithm is more accurate than Naive Bayes.
-SVM accuracy is 0.94 and Naive-Bayes accuracy is 0.92
+SVM accuracy is 0.96 and Naive-Bayes accuracy is 0.94
 As the Naive Bayes treats models independently where as SVM looks at the interaction between them. So performance of SVM is better than Naive Bayes.
 
 **Implementing RBF Kernal SVM method using scikit-learn library**
