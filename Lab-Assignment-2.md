@@ -5,11 +5,11 @@
 * Sai Sree Nikitha Pateel - 26
 * Mutha,Naga Venkata Satya Pranoop - 23
 
-### Introduction
+###Introduction
 
 This report is about Python and Machine Learning.
 
-### Objective
+###Objective
 
 The main aim of the lab work is to create exposure to the Machine learning concepts like Regression, Clustering, Classification, Model Evaluation. Using these concepts below tasks are performed.
 * Performed exploratory data analysis on the data set.
@@ -20,7 +20,7 @@ The main aim of the lab work is to create exposure to the Machine learning conce
 * Found the most repeated trigarms and extracted those sentences and concatenate.
 * Created Multiple Regression on the data set. Evaluated the model using RSME and R2.  
 
-### **1.a.Performing exploratory data analysis on the data set. **
+###**1.a.Performing exploratory data analysis on the data set. **
 
 **Approach**: 
 
@@ -30,7 +30,7 @@ The main aim of the lab work is to create exposure to the Machine learning conce
 * Performed Label Encoding.
 * Translated the text data using Count Vectorizer.
 
-### **1.b.Applying classification algorithms Naive Bayed, SVM and KNN **
+###**1.b.Applying classification algorithms Naive Bayed, SVM and KNN **
 **Approach**: 
 
 * Split the data into train and test data using the train_test_split.
@@ -40,12 +40,37 @@ The main aim of the lab work is to create exposure to the Machine learning conce
 
 **Workflow:**
 
-![](https://github.com/NikithaPateel/Python-and-Deep-Learning/blob/master/Lab_Assignments/Lab_1/code%20and%20output/bank_transcation_code.JPG)
- 
-**Output:**
+**Exploratory Data Analysis:**
 
-###**2.a. Performed Kmeans  and visualized the clusters using sea born.**
-###**b.  Evaluated the silhouette score** 
+![](https://github.com/NikithaPateel/Python-and-Deep-Learning/blob/master/Lab_Assignments/Lab_2/Output/naive_bayes_eda.JPG)
+
+**Naive Bayes**
+
+![](https://github.com/NikithaPateel/Python-and-Deep-Learning/blob/master/Lab_Assignments/Lab_2/Output/naive_bayes_code.JPG)
+ 
+**SVM**
+
+![](https://github.com/NikithaPateel/Python-and-Deep-Learning/blob/master/Lab_Assignments/Lab_2/Output/SVM_code.JPG)
+
+**KNN**
+
+![](https://github.com/NikithaPateel/Python-and-Deep-Learning/blob/master/Lab_Assignments/Lab_2/Output/KNN.JPG)
+
+**Output**
+**Naive Bayes**
+
+![](https://github.com/NikithaPateel/Python-and-Deep-Learning/blob/master/Lab_Assignments/Lab_2/Output/naive_bayes.JPG)
+
+**SVM**
+
+![](https://github.com/NikithaPateel/Python-and-Deep-Learning/blob/master/Lab_Assignments/Lab_2/Output/SVC_Classification.JPG)
+
+**KNN**
+
+![](https://github.com/NikithaPateel/Python-and-Deep-Learning/blob/master/Lab_Assignments/Lab_2/Output/KNN.JPG)
+
+###**2.a.Performed Kmeans  and visualized the clusters using sea born.**
+###**b.Evaluated the silhouette score** 
 
 **Approach:** 
 
@@ -56,13 +81,17 @@ The main aim of the lab work is to create exposure to the Machine learning conce
 
 **Workflow** 
 
-![](https://github.com/NikithaPateel/Python-and-Deep-Learning/blob/master/Lab_Assignments/Lab_1/code%20and%20output/tuple_code.JPG)
+![](https://github.com/NikithaPateel/Python-and-Deep-Learning/blob/master/Lab_Assignments/Lab_2/Output/KMeans_code.JPG)
 
 **Output**
 
-![](https://github.com/NikithaPateel/Python-and-Deep-Learning/blob/master/Lab_Assignments/Lab_1/code%20and%20output/tuple_output.JPG)
+![](https://github.com/NikithaPateel/Python-and-Deep-Learning/blob/master/Lab_Assignments/Lab_2/Output/kmeans-elbow.JPG)
 
-### **3.Performing the NLP operations.**
+![](https://github.com/NikithaPateel/Python-and-Deep-Learning/blob/master/Lab_Assignments/Lab_2/Output/kmeans-clustering.JPG)
+
+![](https://github.com/NikithaPateel/Python-and-Deep-Learning/blob/master/Lab_Assignments/Lab_2/Output/silhoutte_score.JPG)
+
+###**3.Performing the NLP operations.**
 
 **Approach:** 
 * Read the data from the file.
@@ -70,19 +99,53 @@ The main aim of the lab work is to create exposure to the Machine learning conce
 * Extracted the top most repeated trigrams based on the frequency.
 * Found all the sentences with most repeated tri-grams and concatenated the result
 
-
 **Workflow**
+**Tokenization and Lemmatization:**
 
-![](https://github.com/NikithaPateel/Python-and-Deep-Learning/blob/master/Lab_Assignments/Lab_1/code%20and%20output/list_operations_code.JPG)
+![](https://github.com/NikithaPateel/Python-and-Deep-Learning/blob/master/Lab_Assignments/Lab_2/Output/tokenize_lemmatization_code.JPG)
+
+**Trigrams and Most freq Trigrams:**
+
+![](https://github.com/NikithaPateel/Python-and-Deep-Learning/blob/master/Lab_Assignments/Lab_2/Output/trigram_code.JPG)
 
 **Output**
 
-![](https://github.com/NikithaPateel/Python-and-Deep-Learning/blob/master/Lab_Assignments/Lab_1/code%20and%20output/list_output.JPG)
+**Tokenization**
+
+![](https://github.com/NikithaPateel/Python-and-Deep-Learning/blob/master/Lab_Assignments/Lab_2/Output/tokenization.JPG)
+
+**Lemmatization**
+
+![](https://github.com/NikithaPateel/Python-and-Deep-Learning/blob/master/Lab_Assignments/Lab_2/Output/lemmatization.JPG)
+
+**Trigrams**
+
+![](https://github.com/NikithaPateel/Python-and-Deep-Learning/blob/master/Lab_Assignments/Lab_2/Output/Trigrams.JPG)
+
+**Frequently occurring trigrams:
+
+![](https://github.com/NikithaPateel/Python-and-Deep-Learning/blob/master/Lab_Assignments/Lab_2/Output/most_freq_trigrams.JPG) 
 
 ### **4. Created Multiple Regression on the heart dataset and evaluated model using RMSE and R2**
 
 **Workflow**
+**EDA**
 
-![](https://github.com/NikithaPateel/Python-and-Deep-Learning/blob/master/Lab_Assignments/Lab_1/code%20and%20output/longest_substring.JPG)
+![](https://github.com/NikithaPateel/Python-and-Deep-Learning/blob/master/Lab_Assignments/Lab_2/Output/regression_code.JPG)
+
+**Regression**
+
+![](https://github.com/NikithaPateel/Python-and-Deep-Learning/blob/master/Lab_Assignments/Lab_2/Output/regression_code_2.JPG)
 
 **Output**
+**EDA**
+
+![](https://github.com/NikithaPateel/Python-and-Deep-Learning/blob/master/Lab_Assignments/Lab_2/Output/EDA.JPG)
+
+**RSME and R^2**
+
+![](https://github.com/NikithaPateel/Python-and-Deep-Learning/blob/master/Lab_Assignments/Lab_2/Output/RSME.JPG)
+
+**Regression**
+
+![](https://github.com/NikithaPateel/Python-and-Deep-Learning/blob/master/Lab_Assignments/Lab_2/Output/REGRESSION.JPG)
