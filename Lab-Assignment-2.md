@@ -20,7 +20,7 @@ The main aim of the lab work is to create exposure to the Machine learning conce
 * Found the most repeated trigarms and extracted those sentences and concatenate.
 * Created Multiple Regression on the data set. Evaluated the model using RSME and R2.  
 
-### **1.a.Performing exploratory data analysis on the data set. **
+### **1.a.Performing exploratory data analysis on the data set.**
 
 **Approach**: 
 
