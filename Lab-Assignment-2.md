@@ -5,11 +5,11 @@
 * Sai Sree Nikitha Pateel - 26
 * Mutha,Naga Venkata Satya Pranoop - 23
 
-###Introduction
+### Introduction
 
 This report is about Python and Machine Learning.
 
-###Objective
+### Objective
 
 The main aim of the lab work is to create exposure to the Machine learning concepts like Regression, Clustering, Classification, Model Evaluation. Using these concepts below tasks are performed.
 * Performed exploratory data analysis on the data set.
@@ -20,7 +20,7 @@ The main aim of the lab work is to create exposure to the Machine learning conce
 * Found the most repeated trigarms and extracted those sentences and concatenate.
 * Created Multiple Regression on the data set. Evaluated the model using RSME and R2.  
 
-###**1.a.Performing exploratory data analysis on the data set. **
+### **1.a.Performing exploratory data analysis on the data set. **
 
 **Approach**: 
 
@@ -30,7 +30,7 @@ The main aim of the lab work is to create exposure to the Machine learning conce
 * Performed Label Encoding.
 * Translated the text data using Count Vectorizer.
 
-###**1.b.Applying classification algorithms Naive Bayed, SVM and KNN **
+### **1.b.Applying classification algorithms Naive Bayed, SVM and KNN **
 **Approach**: 
 
 * Split the data into train and test data using the train_test_split.
@@ -69,8 +69,8 @@ The main aim of the lab work is to create exposure to the Machine learning conce
 
 ![](https://github.com/NikithaPateel/Python-and-Deep-Learning/blob/master/Lab_Assignments/Lab_2/Output/KNN.JPG)
 
-###**2.a.Performed Kmeans  and visualized the clusters using sea born.**
-###**b.Evaluated the silhouette score** 
+### **2.a.Performed Kmeans  and visualized the clusters using sea born.**
+### **b.Evaluated the silhouette score** 
 
 **Approach:** 
 
@@ -91,7 +91,7 @@ The main aim of the lab work is to create exposure to the Machine learning conce
 
 ![](https://github.com/NikithaPateel/Python-and-Deep-Learning/blob/master/Lab_Assignments/Lab_2/Output/silhoutte_score.JPG)
 
-###**3.Performing the NLP operations.**
+### **3.Performing the NLP operations.**
 
 **Approach:** 
 * Read the data from the file.
