@@ -30,7 +30,7 @@ The main aim of the lab work is to create exposure to the Machine learning conce
 * Performed Label Encoding.
 * Translated the text data using Count Vectorizer.
 
-### **1.b.Applying classification algorithms Naive Bayed, SVM and KNN **
+### **1.b.Applying classification algorithms Naive Bayed, SVM and KNN**
 **Approach**: 
 
 * Split the data into train and test data using the train_test_split.
