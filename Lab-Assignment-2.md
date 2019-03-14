@@ -69,6 +69,8 @@ The main aim of the lab work is to create exposure to the Machine learning conce
 
 ![](https://github.com/NikithaPateel/Python-and-Deep-Learning/blob/master/Lab_Assignments/Lab_2/Output/KNN.JPG)
 
+Accuracy Score with Naive bayes is 0.55 and with KNN and SVM it is 0.67. So KNN and SVM classifiers gives the better result.
+
 ### **2.a.Performed Kmeans  and visualized the clusters using sea born.**
 ### **b.Evaluated the silhouette score** 
 
@@ -86,6 +88,8 @@ The main aim of the lab work is to create exposure to the Machine learning conce
 **Output**
 
 ![](https://github.com/NikithaPateel/Python-and-Deep-Learning/blob/master/Lab_Assignments/Lab_2/Output/kmeans-elbow.JPG)
+
+**The best K value is 2**
 
 ![](https://github.com/NikithaPateel/Python-and-Deep-Learning/blob/master/Lab_Assignments/Lab_2/Output/kmeans-clustering.JPG)
 
@@ -149,3 +153,5 @@ The main aim of the lab work is to create exposure to the Machine learning conce
 **Regression**
 
 ![](https://github.com/NikithaPateel/Python-and-Deep-Learning/blob/master/Lab_Assignments/Lab_2/Output/REGRESSION.JPG)
+
+Performance improves with the EDA.
