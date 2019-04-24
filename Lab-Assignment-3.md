@@ -12,11 +12,11 @@ This report is about Python and Deep Learning.
 ### Objective
 
 The main aim of the lab work is to create exposure to the deep learning concepts 
-*To implement Linear and Logistic Regression.
-*Tuning Hyper parameters to improve the efficiency.
-*Plot the graph on tensor board   
-*Implementation of CNN and LSTM for text classification.
-*Comparing the results of LSTM and CNN.
+* To implement Linear and Logistic Regression.
+* Tuning Hyper parameters to improve the efficiency.
+* Plot the graph on tensor board   
+* Implementation of CNN and LSTM for text classification.
+* Comparing the results of LSTM and CNN.
 
 ### **1.a.Linear Regression**
 
