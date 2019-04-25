@@ -23,112 +23,117 @@ The main aim of the lab work is to create exposure to the deep learning concepts
 **Approach**: 
 
 * Used imdb dataset.
-* Created the model and classified using CNN classification.
+* Created a sequential model.
 * Used 'sigmoid' activation function.
 * Optimizers = Adadelta , SGD
 * Plot graph on Tensor Board
 
 **Workflow:**
 
-** :**
-
+** Implementation of Linear Regression**
+* Load the model
+* Split the train and test data
+* Build the sequential model.
+* Fit the model plot the graph.
+* Change the hyperparameters like learning rate, activation function, optimizer, batch size
 
 **Output**
-**Naive Bayes**
+***Graph of Loss on TensorBoard**
 
-![](https://github.com/NikithaPateel/Python-and-Deep-Learning/blob/master/Lab_Assignments/Lab_2/Output/naive_bayes.JPG)
+***Learning Rate** - parameter to decide the weight of the network.
+*** Learning Rate = 0.01**
 
-**SVM**
+*** Learning Rate = 10**
 
-![](https://github.com/NikithaPateel/Python-and-Deep-Learning/blob/master/Lab_Assignments/Lab_2/Output/SVC_Classification.JPG)
+**Batch Size **- Factor to decide the amount of training data to be used in an iteration.
+*** Batchsize = 32**
 
-**KNN**
+*** Batchsize = 1024**
 
-![](https://github.com/NikithaPateel/Python-and-Deep-Learning/blob/master/Lab_Assignments/Lab_2/Output/KNN.JPG)
 
-Accuracy Score with Naive bayes is 0.55 and with KNN and SVM it is 0.67. So KNN and SVM classifiers gives the better result.
+**Optimizers ** - To update the model in response to the output of the loss function.
 
-### **2.a.Performed Kmeans  and visualized the clusters using sea born.**
-### **b.Evaluated the silhouette score** 
+*** Adam **
+
+*** SGD **
+
+***Activation Function ** - defines whether neurons must be active or not.
+*** sigmoid **
+
+*** tanh **
+
+
+
+
+### **2 Logistic Regression**
+
 
 **Approach:** 
-
 * Used heart data set.
-* Pre processed the data and performed the k-means.
-* The best K value is 2. 
-* Evaluated the Silhouette score.
+* Created a sequential model.
+* Used 'sigmoid' activation function.
+* Optimizers = Adademax , SGD
+* Plot graph on Tensor Board
 
 **Workflow** 
 
-![](https://github.com/NikithaPateel/Python-and-Deep-Learning/blob/master/Lab_Assignments/Lab_2/Output/KMeans_code.JPG)
+* Load the model
+* Split the train and test data
+* Build the sequential model.
+* Fit the model and plot the graph.
+* Change the hyperparameters like learning rate, activation function, optimizer, batch size to improve the accuracy
+
 
 **Output**
+** Loss on Tensor Board
+** Accuracy 
+** Change in Hyperparameters to improve accuracy.
 
-![](https://github.com/NikithaPateel/Python-and-Deep-Learning/blob/master/Lab_Assignments/Lab_2/Output/kmeans-elbow.JPG)
 
-**The best K value is 2**
 
-![](https://github.com/NikithaPateel/Python-and-Deep-Learning/blob/master/Lab_Assignments/Lab_2/Output/kmeans-clustering.JPG)
-
-![](https://github.com/NikithaPateel/Python-and-Deep-Learning/blob/master/Lab_Assignments/Lab_2/Output/silhoutte_score.JPG)
-
-### **3.Performing the NLP operations.**
+### **3.Image classification with CNN model on Monkey species**
 
 **Approach:** 
-* Read the data from the file.
-* Tokenized the text into words and applied the lemmatization technique.
-* Extracted the top most repeated trigrams based on the frequency.
-* Found all the sentences with most repeated tri-grams and concatenated the result
+* used monkey species data set
+* created a sequential model and added convolution layer.
+* fit the model and plot the accuracy and loss.
 
 **Workflow**
-**Tokenization and Lemmatization:**
-
-![](https://github.com/NikithaPateel/Python-and-Deep-Learning/blob/master/Lab_Assignments/Lab_2/Output/tokenize_lemmatization_code.JPG)
-
-**Trigrams and Most freq Trigrams:**
-
-![](https://github.com/NikithaPateel/Python-and-Deep-Learning/blob/master/Lab_Assignments/Lab_2/Output/trigram_code.JPG)
+* load monkey species data set.
+* using imagedatagenerator create train and test generator.
+* build the model and classify data using CNN Classification.
+* plot accuracy and loss.
 
 **Output**
+** Accuracy and loss graph
 
-**Tokenization**
 
-![](https://github.com/NikithaPateel/Python-and-Deep-Learning/blob/master/Lab_Assignments/Lab_2/Output/tokenization.JPG)
+### **4. Implementation of text classification with CNN model**
+** Approach**
+Used movies dataset.
+created a sequential model and added convolution layer.
 
-**Lemmatization**
-
-![](https://github.com/NikithaPateel/Python-and-Deep-Learning/blob/master/Lab_Assignments/Lab_2/Output/lemmatization.JPG)
-
-**Trigrams**
-
-![](https://github.com/NikithaPateel/Python-and-Deep-Learning/blob/master/Lab_Assignments/Lab_2/Output/Trigrams.JPG)
-
-**Frequently occurring trigrams:
-
-![](https://github.com/NikithaPateel/Python-and-Deep-Learning/blob/master/Lab_Assignments/Lab_2/Output/most_freq_trigrams.JPG) 
-
-### **4. Created Multiple Regression on the heart dataset and evaluated model using RMSE and R2**
 
 **Workflow**
-**EDA**
-
-![](https://github.com/NikithaPateel/Python-and-Deep-Learning/blob/master/Lab_Assignments/Lab_2/Output/regression_code.JPG)
-
-**Regression**
-
-![](https://github.com/NikithaPateel/Python-and-Deep-Learning/blob/master/Lab_Assignments/Lab_2/Output/regression_code_2.JPG)
+* load moviereviews data set.
+* Tokenize the dataset.
+* Add convolution layers - input layer, Dropout layer, Maxpool Layer, Dense layer - 256 feature maps, Dense layer with 1 feature map.
+* Fit the model
 
 **Output**
-**EDA**
+** Accuracy
 
-![](https://github.com/NikithaPateel/Python-and-Deep-Learning/blob/master/Lab_Assignments/Lab_2/Output/EDA.JPG)
+### **5. Implementation of text classification with LSTMmodel**
+** Approach**
+Used movies dataset.
+created a sequential model and added LSTM layer.
 
-**RSME and R^2**
 
-![](https://github.com/NikithaPateel/Python-and-Deep-Learning/blob/master/Lab_Assignments/Lab_2/Output/RSME.JPG)
+**Workflow**
+* load moviereviews data set.
+* Tokenize the dataset.
+* Add LSTM layers - input layer, Dropout layer, Maxpool Layer, Dense layer - 256 feature maps, Dense layer with 1 feature map.
+* Fit the model
 
-**Regression**
-
-![](https://github.com/NikithaPateel/Python-and-Deep-Learning/blob/master/Lab_Assignments/Lab_2/Output/REGRESSION.JPG)
-
-Performance improves with the EDA.
+**Output**
+** Accuracy
