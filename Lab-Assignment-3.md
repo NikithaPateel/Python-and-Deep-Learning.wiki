@@ -30,21 +30,8 @@ The main aim of the lab work is to create exposure to the deep learning concepts
 
 **Workflow:**
 
-**Exploratory Data Analysis:**
+** :**
 
-![](https://github.com/NikithaPateel/Python-and-Deep-Learning/blob/master/Lab_Assignments/Lab_2/Output/naive_bayes_eda.JPG)
-
-**Naive Bayes**
-
-![](https://github.com/NikithaPateel/Python-and-Deep-Learning/blob/master/Lab_Assignments/Lab_2/Output/naive_bayes_code.JPG)
- 
-**SVM**
-
-![](https://github.com/NikithaPateel/Python-and-Deep-Learning/blob/master/Lab_Assignments/Lab_2/Output/SVM_code.JPG)
-
-**KNN**
-
-![](https://github.com/NikithaPateel/Python-and-Deep-Learning/blob/master/Lab_Assignments/Lab_2/Output/KNN.JPG)
 
 **Output**
 **Naive Bayes**
