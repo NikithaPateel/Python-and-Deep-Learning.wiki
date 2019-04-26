@@ -30,7 +30,7 @@ The main aim of the lab work is to create exposure to the deep learning concepts
 
 **Workflow:**
 
-** Implementation of Linear Regression**
+**Implementation of Linear Regression**
 * Load the model
 * Split the train and test data
 * Build the sequential model.
@@ -42,27 +42,27 @@ The main aim of the lab work is to create exposure to the deep learning concepts
 **Graph of Loss on TensorBoard**
 
 ***Learning Rate** - parameter to decide the weight of the network.
-*** Learning Rate = 0.01**
+**Learning Rate = 0.01**
 
-*** Learning Rate = 10**
+**Learning Rate = 10**
 
-**Batch Size **- Factor to decide the amount of training data to be used in an iteration.
+***Batch Size - Factor to decide the amount of training data to be used in an iteration.**
 
-*** Batchsize = 32**
+**Batchsize = 32**
 
-*** Batchsize = 1024**
+**Batchsize = 1024**
 
 
-** Optimizers ** - To update the model in response to the output of the loss function.
+***Optimizers  - To update the model in response to the output of the loss function.**
 
-*** Adam **
+**Adam **
 
-*** SGD **
+**SGD **
 
-***Activation Function ** - defines whether neurons must be active or not.
-*** sigmoid **
+***Activation Function  - defines whether neurons must be active or not.**
+**sigmoid**
 
-*** tanh **
+**tanh**
 
 
 
@@ -87,15 +87,18 @@ The main aim of the lab work is to create exposure to the deep learning concepts
 
 
 **Output**
-** Loss on Tensor Board
-** Accuracy 
-** Change in Hyperparameters to improve accuracy.
+**Loss on Tensor Board**
+
+**Accuracy **
+
+**Change in Hyperparameters to improve accuracy.**
 
 
 
 ### **3.Image classification with CNN model on Monkey species**
 
-**Approach:** 
+**Approach:**
+
 * used monkey species data set
 * created a sequential model and added convolution layer.
 * fit the model and plot the accuracy and loss.
@@ -107,11 +110,13 @@ The main aim of the lab work is to create exposure to the deep learning concepts
 * plot accuracy and loss.
 
 **Output**
-** Accuracy and loss graph
+
+**Accuracy and loss graph**
 
 
 ### **4. Implementation of text classification with CNN model**
-** Approach**
+
+**Approach**
 Used movies dataset.
 created a sequential model and added convolution layer.
 
@@ -123,10 +128,12 @@ created a sequential model and added convolution layer.
 * Fit the model
 
 **Output**
-** Accuracy
+**Accuracy**
 
 ### **5. Implementation of text classification with LSTMmodel**
-** Approach**
+
+**Approach**
+
 Used movies dataset.
 created a sequential model and added LSTM layer.
 
@@ -138,4 +145,4 @@ created a sequential model and added LSTM layer.
 * Fit the model
 
 **Output**
-** Accuracy
+**Accuracy**
