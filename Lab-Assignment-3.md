@@ -38,7 +38,8 @@ The main aim of the lab work is to create exposure to the deep learning concepts
 * Change the hyperparameters like learning rate, activation function, optimizer, batch size
 
 **Output**
-***Graph of Loss on TensorBoard**
+
+**Graph of Loss on TensorBoard**
 
 ***Learning Rate** - parameter to decide the weight of the network.
 *** Learning Rate = 0.01**
@@ -46,12 +47,13 @@ The main aim of the lab work is to create exposure to the deep learning concepts
 *** Learning Rate = 10**
 
 **Batch Size **- Factor to decide the amount of training data to be used in an iteration.
+
 *** Batchsize = 32**
 
 *** Batchsize = 1024**
 
 
-**Optimizers ** - To update the model in response to the output of the loss function.
+** Optimizers ** - To update the model in response to the output of the loss function.
 
 *** Adam **
 
