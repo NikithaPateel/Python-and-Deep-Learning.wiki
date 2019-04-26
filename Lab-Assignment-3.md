@@ -41,12 +41,12 @@ The main aim of the lab work is to create exposure to the deep learning concepts
 
 **Graph of Loss on TensorBoard**
 
-***Learning Rate** - parameter to decide the weight of the network.
+**Learning Rate** - parameter to decide the weight of the network.
 **Learning Rate = 0.01**
 
 **Learning Rate = 10**
 
-***Batch Size - Factor to decide the amount of training data to be used in an iteration.**
+**Batch Size - Factor to decide the amount of training data to be used in an iteration.**
 
 **Batchsize = 32**
 
@@ -55,11 +55,12 @@ The main aim of the lab work is to create exposure to the deep learning concepts
 
 ***Optimizers  - To update the model in response to the output of the loss function.**
 
-**Adam **
+**Adam**
 
-**SGD **
+**SGD**
 
-***Activation Function  - defines whether neurons must be active or not.**
+**Activation Function  - defines whether neurons must be active or not.**
+
 **sigmoid**
 
 **tanh**
@@ -89,7 +90,7 @@ The main aim of the lab work is to create exposure to the deep learning concepts
 **Output**
 **Loss on Tensor Board**
 
-**Accuracy **
+**Accuracy** 
 
 **Change in Hyperparameters to improve accuracy.**
 
